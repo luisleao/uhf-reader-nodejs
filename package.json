@@ -1,0 +1,21 @@
+{
+  "name": "uhf-reader-nodejs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Continuous UHF RFID tag reads from an R200 serial reader, logged to console and CSV.",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "read": "node src/read-tags.js --port usbserial-20320 --csv data/uhf-readings.csv",
+    "example:diagnose": "node examples/diagnose-tag-memory.js",
+    "example:read-write": "node examples/read-write-wrapper.js",
+    "list-ports": "node src/read-tags.js --list-ports",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "serialport": "^12.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
